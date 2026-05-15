@@ -1,0 +1,10 @@
+torch
+transformers
+peft
+bitsandbytes
+datasets
+accelerate
+wandb
+ragas
+trl
+sentencepiece

@@ -1,0 +1,3 @@
+{"question": "What is QLoRA?", "answer": "QLoRA is a method for fine-tuning large language models using quantization and low-rank adapters to reduce memory usage."}
+{"question": "What is LoRA?", "answer": "LoRA is a parameter-efficient fine-tuning technique that adds trainable low-rank matrices to transformer layers."}
+{"question": "What is PEFT?", "answer": "PEFT stands for Parameter Efficient Fine-Tuning, a library for fine-tuning large models with minimal trainable parameters."}

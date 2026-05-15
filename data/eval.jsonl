@@ -1,0 +1,2 @@
+{"question": "What is QLoRA?", "answer": "QLoRA is a quantized low-rank adaptation method for fine-tuning LLMs.", "contexts": ["QLoRA combines quantization with LoRA for memory efficient fine-tuning."]}
+{"question": "What is LoRA?", "answer": "LoRA adds low-rank matrices to transformer layers for efficient fine-tuning.", "contexts": ["LoRA is a parameter efficient fine-tuning technique."]}
